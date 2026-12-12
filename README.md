@@ -16,103 +16,104 @@ A curated list of the best crypto airdrop tools, websites, alpha communities, wa
 8. DappRadar Airdrops — [https://dappradar.com/hub/airdrops](https://dappradar.com/hub/airdrops)
 9. AirdropBob — [https://airdropbob.com](https://airdropbob.com)
 10. ICO Drops — [https://icodrops.com](https://icodrops.com)
+11. Airdrop Intelligence — [https://airdropintelligence.xyz](https://airdropintelligence.xyz)
 
 ---
 
 # Testnet + Quest Platforms
 
-11. Galxe — [https://galxe.com](https://galxe.com)
-12. Layer3 — [https://layer3.xyz](https://layer3.xyz)
-13. Intract — [https://www.intract.io](https://www.intract.io)
-14. QuestN — [https://questn.com](https://questn.com)
-15. Zealy — [https://zealy.io](https://zealy.io)
-16. TaskOn — [https://taskon.xyz](https://taskon.xyz)
-17. RabbitHole — [https://rabbithole.gg](https://rabbithole.gg)
-18. Guild.xyz — [https://guild.xyz](https://guild.xyz)
-19. Premint — [https://www.premint.xyz](https://www.premint.xyz)
-20. Alpha Quests — [https://alphaquests.com](https://alphaquests.com)
+12. Galxe — [https://galxe.com](https://galxe.com)
+13. Layer3 — [https://layer3.xyz](https://layer3.xyz)
+14. Intract — [https://www.intract.io](https://www.intract.io)
+15. QuestN — [https://questn.com](https://questn.com)
+16. Zealy — [https://zealy.io](https://zealy.io)
+17. TaskOn — [https://taskon.xyz](https://taskon.xyz)
+18. RabbitHole — [https://rabbithole.gg](https://rabbithole.gg)
+19. Guild.xyz — [https://guild.xyz](https://guild.xyz)
+20. Premint — [https://www.premint.xyz](https://www.premint.xyz)
+21. Alpha Quests — [https://alphaquests.com](https://alphaquests.com)
 
 ---
 
 # Early Alpha Sources
 
-21. RootData — [https://www.rootdata.com](https://www.rootdata.com)
-22. DefiLlama Raises — [https://defillama.com/raises](https://defillama.com/raises)
-23. Messari — [https://messari.io](https://messari.io)
-24. Crunchbase — [https://www.crunchbase.com](https://www.crunchbase.com)
-25. ChainBroker — [https://chainbroker.io](https://chainbroker.io)
-26. Dune Analytics — [https://dune.com](https://dune.com)
-27. Token Terminal — [https://tokenterminal.com](https://tokenterminal.com)
-28. Kaito AI — [https://kaito.ai](https://kaito.ai)
+22. RootData — [https://www.rootdata.com](https://www.rootdata.com)
+23. DefiLlama Raises — [https://defillama.com/raises](https://defillama.com/raises)
+24. Messari — [https://messari.io](https://messari.io)
+25. Crunchbase — [https://www.crunchbase.com](https://www.crunchbase.com)
+26. ChainBroker — [https://chainbroker.io](https://chainbroker.io)
+27. Dune Analytics — [https://dune.com](https://dune.com)
+28. Token Terminal — [https://tokenterminal.com](https://tokenterminal.com)
+29. Kaito AI — [https://kaito.ai](https://kaito.ai)
 
 ---
 
 # Smart Money Tools
 
-29. Nansen — [https://www.nansen.ai](https://www.nansen.ai)
-30. DeBank — [https://debank.com](https://debank.com)
-31. Arkham Intelligence — [https://arkhamintelligence.com](https://arkhamintelligence.com)
-32. 0xScope — [https://0xscope.com](https://0xscope.com)
-33. Zapper — [https://zapper.xyz](https://zapper.xyz)
+30. Nansen — [https://www.nansen.ai](https://www.nansen.ai)
+31. DeBank — [https://debank.com](https://debank.com)
+32. Arkham Intelligence — [https://arkhamintelligence.com](https://arkhamintelligence.com)
+33. 0xScope — [https://0xscope.com](https://0xscope.com)
+34. Zapper — [https://zapper.xyz](https://zapper.xyz)
 
 ---
 
 # Reddit Communities
 
-34. r/airdrop — [https://www.reddit.com/r/airdrop/](https://www.reddit.com/r/airdrop/)
-35. r/CryptoAirdrop — [https://www.reddit.com/r/CryptoAirdrop/](https://www.reddit.com/r/CryptoAirdrop/)
-36. r/defi — [https://www.reddit.com/r/defi/](https://www.reddit.com/r/defi/)
-37. r/CryptoCurrency — [https://www.reddit.com/r/CryptoCurrency/](https://www.reddit.com/r/CryptoCurrency/)
-38. r/ethfinance — [https://www.reddit.com/r/ethfinance/](https://www.reddit.com/r/ethfinance/)
-39. r/solana — [https://www.reddit.com/r/solana/](https://www.reddit.com/r/solana/)
+35. r/airdrop — [https://www.reddit.com/r/airdrop/](https://www.reddit.com/r/airdrop/)
+36. r/CryptoAirdrop — [https://www.reddit.com/r/CryptoAirdrop/](https://www.reddit.com/r/CryptoAirdrop/)
+37. r/defi — [https://www.reddit.com/r/defi/](https://www.reddit.com/r/defi/)
+38. r/CryptoCurrency — [https://www.reddit.com/r/CryptoCurrency/](https://www.reddit.com/r/CryptoCurrency/)
+39. r/ethfinance — [https://www.reddit.com/r/ethfinance/](https://www.reddit.com/r/ethfinance/)
+40. r/solana — [https://www.reddit.com/r/solana/](https://www.reddit.com/r/solana/)
 
 ---
 
 # Twitter/X Alpha Tools
 
-40. X Pro / TweetDeck — [https://pro.x.com](https://pro.x.com)
-41. DexScreener — [https://dexscreener.com](https://dexscreener.com)
-42. DexTools — [https://www.dextools.io](https://www.dextools.io)
-43. BubbleMaps — [https://bubblemaps.io](https://bubblemaps.io)
-44. GMGN AI — [https://gmgn.ai](https://gmgn.ai)
-45. Birdeye — [https://birdeye.so](https://birdeye.so)
+41. X Pro / TweetDeck — [https://pro.x.com](https://pro.x.com)
+42. DexScreener — [https://dexscreener.com](https://dexscreener.com)
+43. DexTools — [https://www.dextools.io](https://www.dextools.io)
+44. BubbleMaps — [https://bubblemaps.io](https://bubblemaps.io)
+45. GMGN AI — [https://gmgn.ai](https://gmgn.ai)
+46. Birdeye — [https://birdeye.so](https://birdeye.so)
 
 ---
 
 # NFT Airdrop Sources
 
-46. Magic Eden — [https://magiceden.io](https://magiceden.io)
-47. OpenSea — [https://opensea.io](https://opensea.io)
-48. Blur — [https://blur.io](https://blur.io)
-49. Tensor — [https://www.tensor.trade](https://www.tensor.trade)
-50. Hyperspace — [https://hyperspace.xyz](https://hyperspace.xyz)
+47. Magic Eden — [https://magiceden.io](https://magiceden.io)
+48. OpenSea — [https://opensea.io](https://opensea.io)
+49. Blur — [https://blur.io](https://blur.io)
+50. Tensor — [https://www.tensor.trade](https://www.tensor.trade)
+51. Hyperspace — [https://hyperspace.xyz](https://hyperspace.xyz)
 
 ---
 
 # Best Bridges to Farm
 
-51. Jumper — [https://jumper.exchange](https://jumper.exchange)
-52. Bungee — [https://www.bungee.exchange](https://www.bungee.exchange)
-53. Relay — [https://relay.link](https://relay.link)
-54. Orbiter Finance — [https://www.orbiter.finance](https://www.orbiter.finance)
-55. Owlto Finance — [https://owlto.finance](https://owlto.finance)
+52. Jumper — [https://jumper.exchange](https://jumper.exchange)
+53. Bungee — [https://www.bungee.exchange](https://www.bungee.exchange)
+54. Relay — [https://relay.link](https://relay.link)
+55. Orbiter Finance — [https://www.orbiter.finance](https://www.orbiter.finance)
+56. Owlto Finance — [https://owlto.finance](https://owlto.finance)
 
 ---
 
 # Security Tools
 
-56. Revoke.cash — [https://revoke.cash](https://revoke.cash)
-57. Pocket Universe — [https://www.pocketuniverse.app](https://www.pocketuniverse.app)
-58. Scam Sniffer — [https://www.scamsniffer.io](https://www.scamsniffer.io)
+57. Revoke.cash — [https://revoke.cash](https://revoke.cash)
+58. Pocket Universe — [https://www.pocketuniverse.app](https://www.pocketuniverse.app)
+59. Scam Sniffer — [https://www.scamsniffer.io](https://www.scamsniffer.io)
 
 ---
 
 # Best Farming Wallets
 
-59. MetaMask — [https://metamask.io](https://metamask.io)
-60. Rabby Wallet — [https://rabby.io](https://rabby.io)
-61. Phantom Wallet — [https://phantom.app](https://phantom.app)
-62. Backpack Wallet — [https://backpack.app](https://backpack.app)
+60. MetaMask — [https://metamask.io](https://metamask.io)
+61. Rabby Wallet — [https://rabby.io](https://rabby.io)
+62. Phantom Wallet — [https://phantom.app](https://phantom.app)
+63. Backpack Wallet — [https://backpack.app](https://backpack.app)
 
 ---
 
